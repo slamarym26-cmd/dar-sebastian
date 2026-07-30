@@ -1,290 +1,675 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <meta name="theme-color" content="#f3eee5">
-<title>المحطة 01 — المدخل | دار سيبستيان</title>
+
+<title>دار سيبستيان تتحدث | المحطة 01</title>
 
 <style>
+
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #f4efe6;
+    --paper: #fbf8f2;
+    --brown: #554638;
+    --gold: #a78963;
+    --light-gold: #d8c6aa;
+    --text: #40362d;
+    --muted: #7b6b5b;
 }
 
 body {
-  margin: 0;
-  background: #f3eee5;
-  color: #3e342b;
-  font-family: Georgia, "Times New Roman", serif;
+    margin: 0;
+    background: var(--cream);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
 }
 
+.page {
+    max-width: 700px;
+    margin: auto;
+    background: var(--paper);
+    min-height: 100vh;
+}
+
+/* HEADER */
+
 .header {
-  padding: 22px 20px;
-  text-align: center;
-  border-bottom: 1px solid #d7cbb9;
-  background: #f8f4ed;
+    padding: 28px 22px 22px;
+    text-align: center;
+    background: var(--paper);
 }
 
 .brand {
-  font-family: Arial, sans-serif;
-  font-size: 11px;
-  letter-spacing: 2px;
-  color: #927653;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    color: var(--gold);
 }
 
-.header h1 {
-  margin: 10px 0 3px;
-  font-size: 25px;
-  font-weight: normal;
+.logo-title {
+    font-size: 30px;
+    font-weight: normal;
+    margin: 12px 0 4px;
 }
 
-.header p {
-  margin: 0;
-  color: #7b6a58;
-  font-size: 14px;
+.logo-subtitle {
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    color: var(--muted);
 }
 
-.container {
-  max-width: 650px;
-  margin: auto;
-  padding-bottom: 50px;
-}
+/* HERO IMAGE */
 
 .hero {
-  width: 100%;
-  height: 280px;
-  background:
-    linear-gradient(rgba(40,30,20,.12), rgba(40,30,20,.25)),
-    url("https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80")
-    center/cover;
+    position: relative;
+    width: 100%;
+    height: 390px;
+    overflow: hidden;
 }
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(0,0,0,0.03),
+            rgba(0,0,0,0.45)
+        );
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 25px;
+    right: 24px;
+    left: 24px;
+    color: white;
+}
+
+.hero-caption small {
+    font-family: Arial, sans-serif;
+    letter-spacing: 2px;
+}
+
+.hero-caption h2 {
+    font-size: 35px;
+    font-weight: normal;
+    margin: 7px 0;
+}
+
+/* CONTENT */
 
 .content {
-  padding: 30px 24px;
+    padding: 35px 25px 50px;
 }
 
-.station {
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  letter-spacing: 2px;
-  color: #9a7d58;
+.station-number {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--gold);
 }
 
-h2 {
-  font-size: 32px;
-  font-weight: normal;
-  margin: 10px 0;
+h1 {
+    font-size: 40px;
+    font-weight: normal;
+    margin: 8px 0;
 }
 
 .subtitle {
-  color: #7c6a57;
-  font-size: 18px;
+    font-size: 20px;
+    color: var(--muted);
 }
 
-.line {
-  width: 55px;
-  height: 1px;
-  background: #a98d68;
-  margin: 24px 0;
+.decorative-line {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 25px 0;
 }
 
-.short {
-  font-size: 19px;
-  line-height: 2;
-}
-
-.audio {
-  margin: 28px 0;
-  padding: 20px;
-  background: #e9dfd1;
-  border-radius: 14px;
-}
-
-.audio-title {
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  margin-bottom: 12px;
-}
-
-audio {
-  width: 100%;
-}
-
-.more {
-  margin-top: 35px;
-  padding-top: 25px;
-  border-top: 1px solid #d7cbb9;
-}
-
-.more h3 {
-  font-size: 23px;
-  font-weight: normal;
-}
-
-.more p {
-  font-size: 17px;
-  line-height: 1.9;
-}
+/* LANGUAGES */
 
 .languages {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  margin: 25px 0;
-  flex-wrap: wrap;
+    display: flex;
+    gap: 8px;
+    margin: 25px 0;
+    flex-wrap: wrap;
 }
 
 .languages button {
-  border: 1px solid #b7a087;
-  background: transparent;
-  padding: 9px 14px;
-  border-radius: 20px;
-  color: #5e5043;
+    border: 1px solid var(--light-gold);
+    background: transparent;
+    color: var(--brown);
+    padding: 9px 17px;
+    border-radius: 30px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
 }
 
 .languages button.active {
-  background: #5e5043;
-  color: white;
+    background: var(--brown);
+    color: white;
+    border-color: var(--brown);
 }
 
-.nav {
-  display: flex;
-  justify-content: space-between;
-  margin-top: 35px;
-  gap: 10px;
+/* TEXT */
+
+.short-text {
+    font-size: 20px;
+    line-height: 2;
 }
 
-.nav a {
-  flex: 1;
-  text-align: center;
-  text-decoration: none;
-  padding: 13px;
-  border-radius: 25px;
-  background: #5e5043;
-  color: white;
-  font-family: Arial, sans-serif;
-  font-size: 13px;
+.long-text {
+    font-size: 17px;
+    line-height: 2;
+    color: #51463d;
 }
+
+/* AUDIO */
+
+.audio-box {
+    margin: 32px 0;
+    padding: 22px;
+    background: #eee5d8;
+    border-radius: 14px;
+    border: 1px solid #dfd0bc;
+}
+
+.audio-title {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+audio {
+    width: 100%;
+}
+
+/* DISCOVER */
+
+.discover {
+    margin-top: 35px;
+    padding-top: 28px;
+    border-top: 1px solid #ddd0bd;
+}
+
+.discover-title {
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+/* IMAGE CREDIT */
+
+.credit {
+    margin-top: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    line-height: 1.7;
+    color: #918477;
+}
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    gap: 10px;
+    margin-top: 35px;
+}
+
+.navigation a {
+    flex: 1;
+    text-align: center;
+    padding: 14px 10px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.home {
+    border: 1px solid var(--brown);
+    color: var(--brown);
+}
+
+.next {
+    background: var(--brown);
+    color: white;
+}
+
+/* FOOTER */
 
 .footer {
-  text-align: center;
-  margin-top: 35px;
-  font-family: Arial, sans-serif;
-  font-size: 11px;
-  color: #8c8073;
+    text-align: center;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    color: #95887b;
 }
+
+@media(max-width:500px) {
+
+    .hero {
+        height: 330px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .short-text {
+        font-size: 18px;
+    }
+
+}
+
 </style>
 </head>
 
+
 <body>
 
+<div class="page">
+
+
 <header class="header">
-  <div class="brand">
-    CENTRE CULTUREL INTERNATIONAL DE HAMMAMET
-  </div>
 
-  <h1>دار سيبستيان تتحدث</h1>
+<div class="brand">
+CENTRE CULTUREL INTERNATIONAL DE HAMMAMET
+</div>
 
-  <p>DAR SEBASTIAN RACONTE</p>
+<div class="logo-title">
+دار سيبستيان تتحدث
+</div>
+
+<div class="logo-subtitle">
+DAR SEBASTIAN RACONTE
+</div>
+
 </header>
 
-<main class="container">
 
-  <div class="hero"></div>
+<section class="hero">
 
-  <section class="content">
+<img
+src="dar-sebastian.jpg"
+alt="دار سيبستيان بالحمامات"
+>
 
-    <div class="station">
-      المحطة 01
-    </div>
+<div class="hero-overlay"></div>
 
-    <h2>المدخل</h2>
+<div class="hero-caption">
 
-    <div class="subtitle">
-      بداية الحكاية
-    </div>
+<small id="heroStation">
+01 — LA PORTE
+</small>
 
-    <div class="languages">
-      <button class="active">العربية</button>
-      <button>Français</button>
-      <button>English</button>
-    </div>
+<h2 id="heroTitle">
+حيث تبدأ الحكاية
+</h2>
 
-    <div class="line"></div>
+</div>
 
-    <p class="short">
-      أنت الآن على عتبة دار سيبستيان، أحد أبرز
-      المعالم الثقافية في الحمامات.
-    </p>
+</section>
 
-    <p class="short">
-      هذا المكان الذي كان في بدايته مسكنًا خاصًا،
-      أصبح اليوم فضاءً مفتوحًا للفن والثقافة
-      واللقاء بين تونس والعالم.
-    </p>
 
-    <div class="audio">
+<main class="content">
 
-      <div class="audio-title">
-        🎧 استمع إلى حكاية المكان
-      </div>
 
-      <audio controls>
-        <source src="" type="audio/mpeg">
-      </audio>
+<div class="station-number" id="stationNumber">
+المحطة 01
+</div>
 
-      <small>
-        التسجيل الصوتي سيضاف لاحقًا
-      </small>
 
-    </div>
+<h1 id="title">
+العتبة
+</h1>
 
-    <div class="more">
 
-      <h3>اكتشف القصة كاملة</h3>
+<div class="subtitle" id="subtitle">
+حيث تبدأ الحكاية
+</div>
 
-      <p>
-        ارتبطت الدار باسم جورج سيبستيان، الذي جعل
-        من الحمامات فضاءً خاصًا في حياته، قبل أن
-        تنتقل الدار إلى الدولة التونسية وتصبح مقرًا
-        للمركز الثقافي الدولي بالحمامات.
-      </p>
 
-      <p>
-        تجمع الدار بين العمارة والحديقة والبحر،
-        وتروي من خلال فضاءاتها قصة التحول من
-        منزل خاص إلى مكان للثقافة والإبداع.
-      </p>
+<div class="languages">
 
-      <p>
-        خلال جولتك، ستكتشف تفاصيل العمارة،
-        الغرف، الفناء، الحديقة، المسبح والمسرح،
-        وكل محطة تحمل جزءًا من ذاكرة المكان.
-      </p>
+<button
+class="active"
+onclick="changeLanguage('ar')"
+id="arBtn">
+العربية
+</button>
 
-    </div>
+<button
+onclick="changeLanguage('fr')"
+id="frBtn">
+Français
+</button>
 
-    <div class="nav">
+<button
+onclick="changeLanguage('en')"
+id="enBtn">
+English
+</button>
 
-      <a href="index.html">
-        ← الرئيسية
-      </a>
+</div>
 
-      <a href="station02.html">
-        المحطة التالية →
-      </a>
 
-    </div>
+<div class="decorative-line"></div>
 
-    <div class="footer">
-      دار سيبستيان — الحمامات
-      <br>
-      الذاكرة مستمرة
-    </div>
 
-  </section>
+<p
+class="short-text"
+id="shortText">
+
+أنت الآن على عتبة دار سيبستيان،
+أحد أبرز المعالم الثقافية في الحمامات.
+
+</p>
+
+
+<p
+class="short-text"
+id="shortText2">
+
+هنا تبدأ رحلة في مكان يجمع بين العمارة،
+والحديقة، والبحر، وذاكرة الفن والثقافة.
+
+</p>
+
+
+<!-- AUDIO -->
+
+<div class="audio-box">
+
+<div
+class="audio-title"
+id="audioTitle">
+
+🎧 استمع إلى حكاية المكان
+
+</div>
+
+<audio controls>
+
+<!-- سنضع التسجيل الصوتي هنا لاحقًا -->
+
+</audio>
+
+</div>
+
+
+<!-- LONG TEXT -->
+
+<section class="discover">
+
+<h2
+class="discover-title"
+id="discoverTitle">
+
+اكتشف القصة كاملة
+
+</h2>
+
+
+<p
+class="long-text"
+id="longText">
+
+ترتبط دار سيبستيان بتاريخ الحمامات الثقافي
+والمعماري. وقد أصبحت هذه الدار، التي ارتبط
+اسمها بجورج سيبستيان، جزءًا من الذاكرة
+الثقافية للمدينة.
+
+من خلال هندستها وفضاءاتها الداخلية وحدائقها،
+تكشف الدار عن علاقة خاصة بين الإنسان
+والطبيعة، وبين العمارة والضوء والبحر.
+
+ومع مرور الزمن، انتقلت من فضاء خاص إلى
+فضاء ثقافي مفتوح، وأصبحت مقرًا للمركز
+الثقافي الدولي بالحمامات.
+
+اليوم، تستمر الدار في استقبال الفنانين
+والمبدعين والجمهور، لتبقى مكانًا حيًا
+تتجاور فيه الذاكرة مع الإبداع.
+
+</p>
+
+</section>
+
+
+<!-- CREDIT -->
+
+<div class="credit">
+
+Photo : Habib M’henni / Wikimedia Commons<br>
+
+Licence : CC BY-SA 3.0
+
+</div>
+
+
+<!-- NAVIGATION -->
+
+<div class="navigation">
+
+<a
+href="index.html"
+class="home"
+id="homeButton">
+
+← الرئيسية
+
+</a>
+
+
+<a
+href="station02.html"
+class="next"
+id="nextButton">
+
+المحطة التالية →
+
+</a>
+
+</div>
+
 
 </main>
 
+
+<footer class="footer">
+
+دار سيبستيان — الحمامات
+
+<br>
+
+الذاكرة مستمرة
+
+</footer>
+
+
+</div>
+
+
+<script>
+
+
+const content = {
+
+ar: {
+
+direction: "rtl",
+
+station: "المحطة 01",
+
+heroStation: "01 — العتبة",
+
+heroTitle: "حيث تبدأ الحكاية",
+
+title: "العتبة",
+
+subtitle: "حيث تبدأ الحكاية",
+
+shortText:
+"أنت الآن على عتبة دار سيبستيان، أحد أبرز المعالم الثقافية في الحمامات.",
+
+shortText2:
+"هنا تبدأ رحلة في مكان يجمع بين العمارة، والحديقة، والبحر، وذاكرة الفن والثقافة.",
+
+audio:
+"🎧 استمع إلى حكاية المكان",
+
+discover:
+"اكتشف القصة كاملة",
+
+longText:
+"ترتبط دار سيبستيان بتاريخ الحمامات الثقافي والمعماري. وقد أصبحت هذه الدار، التي ارتبط اسمها بجورج سيبستيان، جزءًا من الذاكرة الثقافية للمدينة. من خلال هندستها وفضاءاتها الداخلية وحدائقها، تكشف الدار عن علاقة خاصة بين الإنسان والطبيعة، وبين العمارة والضوء والبحر. ومع مرور الزمن، انتقلت من فضاء خاص إلى فضاء ثقافي مفتوح، وأصبحت مقرًا للمركز الثقافي الدولي بالحمامات. اليوم، تستمر الدار في استقبال الفنانين والمبدعين والجمهور، لتبقى مكانًا حيًا تتجاور فيه الذاكرة مع الإبداع.",
+
+home: "← الرئيسية",
+
+next: "المحطة التالية →"
+
+},
+
+
+fr: {
+
+direction: "ltr",
+
+station: "STATION 01",
+
+heroStation: "01 — LE SEUIL",
+
+heroTitle: "Là où commence l'histoire",
+
+title: "Le seuil",
+
+subtitle: "Là où commence l'histoire",
+
+shortText:
+"Vous vous trouvez maintenant au seuil de Dar Sébastien, l’un des lieux culturels emblématiques de Hammamet.",
+
+shortText2:
+"Ici commence un parcours à travers un lieu où se rencontrent architecture, jardin, mer et mémoire artistique.",
+
+audio:
+"🎧 Écouter l’histoire du lieu",
+
+discover:
+"Découvrir l’histoire complète",
+
+longText:
+"Dar Sébastien est profondément liée à l’histoire culturelle et architecturale de Hammamet. Associée au nom de George Sébastian, la demeure est devenue une partie importante de la mémoire culturelle de la ville. Son architecture, ses espaces intérieurs et ses jardins révèlent une relation particulière entre l’être humain et la nature, entre l’architecture, la lumière et la mer. Au fil du temps, la demeure est passée d’un espace privé à un lieu culturel ouvert, devenant le siège du Centre culturel international de Hammamet. Aujourd’hui, elle continue d’accueillir artistes, créateurs et public, faisant dialoguer mémoire et création.",
+
+home: "← Accueil",
+
+next: "Station suivante →"
+
+},
+
+
+en: {
+
+direction: "ltr",
+
+station: "STATION 01",
+
+heroStation: "01 — THE THRESHOLD",
+
+heroTitle: "Where the story begins",
+
+title: "The Threshold",
+
+subtitle: "Where the story begins",
+
+shortText:
+"You are now standing at the threshold of Dar Sebastian, one of Hammamet’s iconic cultural landmarks.",
+
+shortText2:
+"Here begins a journey through a place where architecture, gardens, sea and artistic memory meet.",
+
+audio:
+"🎧 Listen to the story",
+
+discover:
+"Discover the full story",
+
+longText:
+"Dar Sebastian is closely connected to the cultural and architectural history of Hammamet. Associated with the name of George Sebastian, the house has become an important part of the city’s cultural memory. Through its architecture, interior spaces and gardens, the house reveals a distinctive relationship between people and nature, architecture, light and the sea. Over time, the residence evolved from a private home into an open cultural space and became the home of the International Cultural Centre of Hammamet. Today, it continues to welcome artists, creators and audiences, keeping memory and creativity alive side by side.",
+
+home: "← Home",
+
+next: "Next station →"
+
+}
+
+};
+
+
+function changeLanguage(lang) {
+
+const c = content[lang];
+
+document.documentElement.lang = lang;
+
+document.documentElement.dir = c.direction;
+
+document.getElementById("stationNumber").textContent = c.station;
+
+document.getElementById("heroStation").textContent = c.heroStation;
+
+document.getElementById("heroTitle").textContent = c.heroTitle;
+
+document.getElementById("title").textContent = c.title;
+
+document.getElementById("subtitle").textContent = c.subtitle;
+
+document.getElementById("shortText").textContent = c.shortText;
+
+document.getElementById("shortText2").textContent = c.shortText2;
+
+document.getElementById("audioTitle").textContent = c.audio;
+
+document.getElementById("discoverTitle").textContent = c.discover;
+
+document.getElementById("longText").textContent = c.longText;
+
+document.getElementById("homeButton").textContent = c.home;
+
+document.getElementById("nextButton").textContent = c.next;
+
+
+/* active button */
+
+document.querySelectorAll(".languages button")
+.forEach(btn => btn.classList.remove("active"));
+
+document.getElementById(lang + "Btn")
+.classList.add("active");
+
+}
+
+
+</script>
+
 </body>
+
 </html>
