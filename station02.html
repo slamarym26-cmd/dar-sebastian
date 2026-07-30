@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>دار سيبستيان تتحدث — المحطة 02</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600&display=swap');
+
+:root{
+  --cream:#f7f2e8;
+  --paper:#fbf8f1;
+  --brown:#514337;
+  --gold:#a58a61;
+  --line:#d8c7a8;
+  --soft:#eee7da;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:var(--cream);
+  color:var(--brown);
+  font-family:"Amiri",serif;
+}
+
+.page{
+  max-width:900px;
+  margin:auto;
+  background:var(--paper);
+  min-height:100vh;
+  box-shadow:0 0 40px rgba(70,50,30,.08);
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+  text-align:center;
+  padding:48px 24px 34px;
+}
+
+.kicker{
+  font-family:"Cormorant Garamond",serif;
+  font-size:18px;
+  letter-spacing:4px;
+  color:var(--gold);
+  margin-bottom:24px;
+}
+
+.logo-title{
+  font-size:42px;
+  line-height:1.25;
+  margin:0;
+  font-weight:700;
+}
+
+.logo-subtitle{
+  margin-top:8px;
+  font-family:"Cormorant Garamond",serif;
+  font-size:25px;
+  letter-spacing:2px;
+  color:#756657;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+  position:relative;
+  width:100%;
+  height:470px;
+  overflow:hidden;
+}
+
+.hero img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+}
+
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(
+      to top,
+      rgba(35,27,20,.68),
+      rgba(35,27,20,.05) 60%
+    );
+}
+
+.hero-text{
+  position:absolute;
+  z-index:2;
+  right:40px;
+  bottom:35px;
+  color:white;
+}
+
+.hero-number{
+  font-family:"Cormorant Garamond",serif;
+  font-size:20px;
+  letter-spacing:3px;
+}
+
+.hero-title{
+  font-size:40px;
+  margin-top:8px;
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+
+.content{
+  padding:55px 42px 70px;
+}
+
+.station-label{
+  color:var(--gold);
+  font-size:17px;
+  letter-spacing:3px;
+}
+
+h1{
+  font-size:48px;
+  margin:5px 0 0;
+}
+
+.subtitle{
+  color:#8a7967;
+  font-size:25px;
+  margin-top:5px;
+}
+
+
+/* =========================
+   LANGUAGES
+========================= */
+
+.languages{
+  display:flex;
+  gap:12px;
+  margin:35px 0 30px;
+  justify-content:flex-start;
+}
+
+.lang{
+  border:1px solid var(--line);
+  background:transparent;
+  color:var(--brown);
+  border-radius:30px;
+  padding:10px 25px;
+  font-size:16px;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.lang.active,
+.lang:hover{
+  background:var(--brown);
+  color:white;
+}
+
+
+/* =========================
+   DIVIDER
+========================= */
+
+.divider{
+  width:90px;
+  height:1px;
+  background:var(--gold);
+  margin:30px 0;
+}
+
+
+/* =========================
+   TEXT
+========================= */
+
+.intro{
+  font-size:22px;
+  line-height:2.1;
+  color:#66584b;
+}
+
+.story{
+  display:none;
+  margin-top:20px;
+  font-size:20px;
+  line-height:2;
+  color:#65574b;
+}
+
+.story.show{
+  display:block;
+}
+
+.more{
+  margin-top:22px;
+  border:none;
+  background:none;
+  color:var(--gold);
+  font-family:inherit;
+  font-size:18px;
+  cursor:pointer;
+  padding:0;
+}
+
+
+/* =========================
+   ARCHITECTURE QUOTE
+========================= */
+
+.quote{
+  margin:40px 0;
+  padding:28px 25px;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  text-align:center;
+}
+
+.quote-text{
+  font-size:25px;
+  line-height:1.8;
+}
+
+.quote-mark{
+  font-family:Georgia,serif;
+  color:var(--gold);
+  font-size:42px;
+  line-height:1;
+}
+
+
+/* =========================
+   INFO CARDS
+========================= */
+
+.info{
+  margin-top:45px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+}
+
+.info-card{
+  padding:22px;
+  background:var(--soft);
+  border-right:3px solid var(--gold);
+}
+
+.info-label{
+  font-size:14px;
+  color:var(--gold);
+  margin-bottom:5px;
+}
+
+.info-value{
+  font-size:18px;
+}
+
+
+/* =========================
+   AUDIO
+========================= */
+
+.audio-box{
+  margin-top:38px;
+  padding:24px;
+  border:1px solid var(--line);
+  background:#f4eee3;
+}
+
+.audio-title{
+  font-size:21px;
+  margin-bottom:14px;
+}
+
+audio{
+  width:100%;
+}
+
+.audio-note{
+  display:block;
+  margin-top:10px;
+  color:#8b7c6d;
+  font-size:13px;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navigation{
+  margin-top:55px;
+  padding-top:30px;
+  border-top:1px solid var(--line);
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.nav-button{
+  text-decoration:none;
+  color:var(--brown);
+  border:1px solid var(--line);
+  padding:12px 20px;
+  border-radius:30px;
+  font-size:16px;
+}
+
+.nav-button:hover{
+  background:var(--brown);
+  color:white;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+  text-align:center;
+  padding:30px;
+  font-family:"Cormorant Garamond",serif;
+  font-size:15px;
+  color:#9b8b76;
+  letter-spacing:1px;
+}
+
+
+/* =========================
+   LTR
+========================= */
+
+body.ltr{
+  direction:ltr;
+}
+
+body.ltr .hero-text{
+  left:40px;
+  right:auto;
+}
+
+body.ltr .info-card{
+  border-right:none;
+  border-left:3px solid var(--gold);
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+  .header{
+    padding:32px 18px 25px;
+  }
+
+  .kicker{
+    font-size:13px;
+    letter-spacing:3px;
+  }
+
+  .logo-title{
+    font-size:31px;
+  }
+
+  .logo-subtitle{
+    font-size:20px;
+  }
+
+  .hero{
+    height:410px;
+  }
+
+  .hero-text{
+    right:24px;
+    bottom:25px;
+  }
+
+  body.ltr .hero-text{
+    left:24px;
+  }
+
+  .hero-title{
+    font-size:32px;
+  }
+
+  .content{
+    padding:40px 24px 55px;
+  }
+
+  h1{
+    font-size:40px;
+  }
+
+  .subtitle{
+    font-size:21px;
+  }
+
+  .languages{
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+
+  .lang{
+    padding:9px 19px;
+  }
+
+  .intro{
+    font-size:20px;
+    line-height:2;
+  }
+
+  .story{
+    font-size:18px;
+  }
+
+  .quote-text{
+    font-size:21px;
+  }
+
+  .info{
+    grid-template-columns:1fr;
+  }
+
+  .navigation{
+    flex-direction:column;
+  }
+
+  .nav-button{
+    text-align:center;
+  }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div class="page">
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header class="header">
+
+  <div class="kicker">
+    CENTRE CULTUREL INTERNATIONAL DE HAMMAMET
+  </div>
+
+  <h2
+    class="logo-title"
+    data-ar="دار سيبستيان تتحدث"
+    data-fr="Dar Sebastian raconte"
+    data-en="Dar Sebastian speaks">
+
+    دار سيبستيان تتحدث
+
+  </h2>
+
+  <div class="logo-subtitle">
+    DAR SEBASTIAN RACONTE
+  </div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+  <!-- صورة المحطة 02 -->
+  <img
+    src="station02.jpeg"
+    alt="الدار الكبرى — دار سيبستيان">
+
+  <div class="hero-text">
+
+    <div class="hero-number">
+      LA GRANDE MAISON — 02
+    </div>
+
+    <div
+      class="hero-title"
+      data-ar="عمارة تحاور الضوء"
+      data-fr="Une architecture qui dialogue avec la lumière"
+      data-en="Architecture in dialogue with light">
+
+      عمارة تحاور الضوء
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     MAIN CONTENT
+========================= -->
+
+<main class="content">
+
+
+  <div class="station-label">
+
+    <span
+      data-ar="المحطة 02"
+      data-fr="STATION 02"
+      data-en="STATION 02">
+
+      المحطة 02
+
+    </span>
+
+  </div>
+
+
+  <h1
+    data-ar="الدار الكبرى"
+    data-fr="La Grande Maison"
+    data-en="The Great House">
+
+    الدار الكبرى
+
+  </h1>
+
+
+  <div
+    class="subtitle"
+    data-ar="عمارة تحاور الضوء"
+    data-fr="Une architecture qui dialogue avec la lumière"
+    data-en="Architecture in dialogue with light">
+
+    عمارة تحاور الضوء
+
+  </div>
+
+
+  <!-- =========================
+       LANGUAGES
+  ========================= -->
+
+  <div class="languages">
+
+    <button
+      class="lang active"
+      onclick="setLanguage('ar')">
+
+      العربية
+
+    </button>
+
+
+    <button
+      class="lang"
+      onclick="setLanguage('fr')">
+
+      Français
+
+    </button>
+
+
+    <button
+      class="lang"
+      onclick="setLanguage('en')">
+
+      English
+
+    </button>
+
+  </div>
+
+
+  <div class="divider"></div>
+
+
+  <!-- =========================
+       INTRO
+  ========================= -->
+
+  <div
+    class="intro"
+    data-ar="أكثر من منزل... إنها درس في العمارة. تتكوّن دار سيبستيان من فضاءات متعددة، لكل منها طابعها المعماري والزخرفي الخاص. هنا تتجاور الأقواس والرخام والضوء والظل، في حوار يجمع بين تقاليد العمارة التونسية وذوق جورج سيبستيان."
+    data-fr="Plus qu'une demeure... une leçon d'architecture. Dar Sébastien se compose de plusieurs espaces, chacun possédant son propre caractère architectural et décoratif. Arches, marbre, lumière et ombre s'y rencontrent dans un dialogue entre tradition architecturale tunisienne et sensibilité de George Sébastien."
+    data-en="More than a residence... a lesson in architecture. Dar Sebastian is composed of a series of spaces, each with its own architectural and decorative character. Arches, marble, light and shadow come together in a dialogue between Tunisian architectural traditions and George Sebastian's personal taste.">
+
+    أكثر من منزل... إنها درس في العمارة.
+    تتكوّن دار سيبستيان من فضاءات متعددة،
+    لكل منها طابعها المعماري والزخرفي الخاص.
+    هنا تتجاور الأقواس والرخام والضوء والظل،
+    في حوار يجمع بين تقاليد العمارة التونسية
+    وذوق جورج سيبستيان.
+
+  </div>
+
+
+  <!-- =========================
+       QUOTE
+  ========================= -->
+
+  <section class="quote">
+
+    <div class="quote-mark">“</div>
+
+    <div
+      class="quote-text"
+      data-ar="في دار سيبستيان، لا تنفصل العمارة عن الضوء والطبيعة."
+      data-fr="À Dar Sébastien, l'architecture ne se sépare jamais de la lumière et de la nature."
+      data-en="At Dar Sebastian, architecture is never separated from light and nature.">
+
+      في دار سيبستيان،
+      لا تنفصل العمارة عن الضوء والطبيعة.
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       FULL STORY
+  ========================= -->
+
+  <button
+    class="more"
+    onclick="toggleStory()"
+    id="moreButton">
+
+    اقرأ القصة كاملة ＋
+
+  </button>
+
+
+  <div
+    class="story"
+    id="story">
+
+    <div
+      data-ar="تُعرف دار سيبستيان بالدار الكبرى، وهي قلب هذا المركّب المعماري. لا تقوم قيمتها على حجمها فحسب، بل على تنوّع فضاءاتها وتفاصيلها. تضم الدار عدة غرف، لكل واحدة منها شخصيتها المعمارية وزخرفتها وأثاثها. ومن بينها الغرفة الرومانية، وغرفة البرتقال، والغرفة السوداء، التي يتميز رخام أرضيتها الأسود بانسجامه مع تقوّسات القباب. تكشف هذه التفاصيل عن حوار بين تقاليد العمارة التونسية والذوق الشخصي لجورج سيبستيان. وفي هذا المكان، لا تبدو العمارة منفصلة عن الضوء والطبيعة؛ فالفناء والحدائق والتراس المطل على البحر تشكل امتدادًا طبيعيًا للدار."
+      data-fr="La demeure, connue comme la « Grande Maison », constitue le cœur de cet ensemble architectural. Sa valeur ne réside pas seulement dans ses dimensions, mais aussi dans la diversité de ses espaces et de ses détails. Elle comprend plusieurs chambres, chacune dotée de sa propre architecture, de sa décoration et de son mobilier. Parmi elles figurent notamment la chambre romaine, la chambre orange et la chambre noire, caractérisée par son sol en marbre noir et ses voûtes. Ces détails révèlent un dialogue entre les traditions de l'architecture tunisienne et le goût personnel de George Sébastien. Ici, l'architecture entretient un rapport étroit avec la lumière et la nature : le patio, les jardins et la terrasse tournée vers la mer prolongent naturellement la demeure."
+      data-en="Known as the Great House, Dar Sebastian forms the architectural heart of the estate. Its significance lies not only in its scale, but also in the variety of its spaces and details. The house contains several rooms, each with its own architecture, decoration and furnishings. Among them are the Roman Room, the Orange Room and the Black Room, distinguished by its black marble floor and curved vaults. These details reveal a dialogue between Tunisian architectural traditions and George Sebastian's personal aesthetic. Here, architecture is closely connected to light and nature: the patio, gardens and sea-facing terrace form a natural extension of the house.">
+
+      تُعرف دار سيبستيان بالدار الكبرى، وهي قلب هذا
+      المركّب المعماري. لا تقوم قيمتها على حجمها فحسب،
+      بل على تنوّع فضاءاتها وتفاصيلها.
+
+      <br><br>
+
+      تضم الدار عدة غرف، لكل واحدة منها شخصيتها
+      المعمارية وزخرفتها وأثاثها. ومن بينها الغرفة
+      الرومانية، وغرفة البرتقال، والغرفة السوداء،
+      التي يتميز رخام أرضيتها الأسود بانسجامه
+      مع تقوّسات القباب.
+
+      <br><br>
+
+      تكشف هذه التفاصيل عن حوار بين تقاليد العمارة
+      التونسية والذوق الشخصي لجورج سيبستيان.
+
+      <br><br>
+
+      وفي هذا المكان، لا تبدو العمارة منفصلة عن
+      الضوء والطبيعة؛ فالفناء والحدائق والتراس
+      المطل على البحر تشكل امتدادًا طبيعيًا للدار.
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================
+       AUDIO
+  ========================= -->
+
+  <section class="audio-box">
+
+    <div
+      class="audio-title"
+      data-ar="🎧 استمع إلى الحكاية"
+      data-fr="🎧 Écoutez le récit"
+      data-en="🎧 Listen to the story">
+
+      🎧 استمع إلى الحكاية
+
+    </div>
+
+
+    <audio controls>
+
+      <!-- أضيفي الملف الصوتي لاحقًا -->
+
+      <source src="" type="audio/mpeg">
+
+    </audio>
+
+
+    <small
+      class="audio-note"
+      data-ar="سيُضاف التسجيل الصوتي قريبًا."
+      data-fr="L'enregistrement audio sera ajouté prochainement."
+      data-en="The audio recording will be added soon.">
+
+      سيُضاف التسجيل الصوتي قريبًا.
+
+    </small>
+
+  </section>
+
+
+  <!-- =========================
+       INFORMATION
+  ========================= -->
+
+  <section class="info">
+
+
+    <div class="info-card">
+
+      <div
+        class="info-label"
+        data-ar="المكان"
+        data-fr="LIEU"
+        data-en="LOCATION">
+
+        المكان
+
+      </div>
+
+
+      <div
+        class="info-value"
+        data-ar="الدار الكبرى — دار سيبستيان"
+        data-fr="La Grande Maison — Dar Sébastien"
+        data-en="The Great House — Dar Sebastian">
+
+        الدار الكبرى — دار سيبستيان
+
+      </div>
+
+    </div>
+
+
+    <div class="info-card">
+
+      <div
+        class="info-label"
+        data-ar="المحطة"
+        data-fr="STATION"
+        data-en="STATION">
+
+        المحطة
+
+      </div>
+
+
+      <div class="info-value">
+
+        02 —
+
+        <span
+          data-ar="الدار الكبرى"
+          data-fr="La Grande Maison"
+          data-en="The Great House">
+
+          الدار الكبرى
+
+        </span>
+
+      </div>
+
+    </div>
+
+
+  </section>
+
+
+  <!-- =========================
+       NAVIGATION
+  ========================= -->
+
+  <nav class="navigation">
+
+
+    <a
+      class="nav-button"
+      href="station01.html"
+      data-ar="← المحطة السابقة"
+      data-fr="← Station précédente"
+      data-en="← Previous station">
+
+      ← المحطة السابقة
+
+    </a>
+
+
+    <a
+      class="nav-button"
+      href="station03.html"
+      data-ar="المحطة التالية →"
+      data-fr="Station suivante →"
+      data-en="Next station →">
+
+      المحطة التالية →
+
+    </a>
+
+
+  </nav>
+
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+  DAR SEBASTIAN RACONTE · HAMMAMET
+
+</footer>
+
+
+</div>
+
+
+<script>
+
+/* =================================
+   LANGUAGE SYSTEM
+================================= */
+
+let currentLanguage = "ar";
+
+
+function setLanguage(language){
+
+  currentLanguage = language;
+
+
+  /* اتجاه الصفحة */
+
+  document.documentElement.lang = language;
+
+  document.documentElement.dir =
+    language === "ar" ? "rtl" : "ltr";
+
+  document.body.classList.toggle(
+    "ltr",
+    language !== "ar"
+  );
+
+
+  /* تغيير النصوص */
+
+  document
+    .querySelectorAll("[data-ar]")
+    .forEach(element => {
+
+      const text =
+        element.getAttribute(
+          "data-" + language
+        );
+
+      if(text !== null){
+
+        /*
+         لا نغير محتوى story بالكامل
+         لأننا نريد الحفاظ على فقراته.
+        */
+
+        if(element.id !== "story"){
+
+          element.textContent = text;
+
+        }
+
+      }
+
+    });
+
+
+  /* تحديث أزرار اللغة */
+
+  document
+    .querySelectorAll(".lang")
+    .forEach(button => {
+
+      button.classList.remove("active");
+
+    });
+
+
+  if(language === "ar"){
+    document
+      .querySelectorAll(".lang")[0]
+      .classList.add("active");
+  }
+
+
+  if(language === "fr"){
+    document
+      .querySelectorAll(".lang")[1]
+      .classList.add("active");
+  }
+
+
+  if(language === "en"){
+    document
+      .querySelectorAll(".lang")[2]
+      .classList.add("active");
+  }
+
+
+  /* تحديث زر القصة */
+
+  updateStoryButton();
+
+}
+
+
+/* =================================
+   FULL STORY
+================================= */
+
+function toggleStory(){
+
+  const story =
+    document.getElementById("story");
+
+  story.classList.toggle("show");
+
+  updateStoryButton();
+
+}
+
+
+function updateStoryButton(){
+
+  const button =
+    document.getElementById("moreButton");
+
+  const story =
+    document.getElementById("story");
+
+
+  if(story.classList.contains("show")){
+
+    const labels = {
+
+      ar:"إخفاء القصة −",
+
+      fr:"Masquer le récit −",
+
+      en:"Hide story −"
+
+    };
+
+    button.textContent =
+      labels[currentLanguage];
+
+  }else{
+
+    const labels = {
+
+      ar:"اقرأ القصة كاملة ＋",
+
+      fr:"Lire le récit complet ＋",
+
+      en:"Read the full story ＋"
+
+    };
+
+    button.textContent =
+      labels[currentLanguage];
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>
